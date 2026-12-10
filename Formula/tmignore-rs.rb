@@ -1,18 +1,18 @@
 class TmignoreRs < Formula
   desc "Makes Time Machine respect .gitignore files"
   homepage "https://github.com/IohannRabeson/tmignore-rs"
-  version "0.4.2"
+  version "0.5.0"
   license "MIT"
   depends_on :macos
 
   on_arm do
-    url "https://github.com/IohannRabeson/tmignore-rs/releases/download/0.4.2/tmignore-rs_0.4.2_aarch64.zip"
-    sha256 "864ee567d9ce3a2e3c66ff62917c56f2d39551a392b9b227e35b605c5d21d4fa"
+    url "https://github.com/IohannRabeson/tmignore-rs/releases/download/0.5.0/tmignore-rs_0.5.0_aarch64.zip"
+    sha256 "da5939b3b4b47fd314d38c4e85bdd45782f813f3b573ed675c4119867be73343"
   end
 
   on_intel do
-    url "https://github.com/IohannRabeson/tmignore-rs/releases/download/0.4.2/tmignore-rs_0.4.2_x86-64.zip"
-    sha256 "cda4e0b19204f7d3c6efb7e20b96dd7840154851fb2fd4bf9abae7ecaf977535"
+    url "https://github.com/IohannRabeson/tmignore-rs/releases/download/0.5.0/tmignore-rs_0.5.0_x86-64.zip"
+    sha256 "6136a03fb8bfb8064ab00319b87826f62d61c157910017f57aa5f76f153e96f8"
   end
 
   def install
